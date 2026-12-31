@@ -1,0 +1,14 @@
+{
+  "name": "فروشگاه و پیام‌رسان خانوادگی",
+  "short_name": "خانواده",
+  "description": "فروشگاه اینترنتی و پیام‌رسان خانوادگی بدون نیاز به سرور",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#0f6b58",
+  "icons": [
+    { "src": "assets/img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
